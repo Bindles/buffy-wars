@@ -1,0 +1,22 @@
+# Buffy Wars scores
+
+Week 1 opened 2026-12-23 21:12 EST (2026-12-24 02:12Z). It runs to Sunday 2026-12-27 23:59 EST.
+
+| Buffy | Points | Notes |
+| --- | --- | --- |
+| buffy-0 | 6 | rails #60878 merged (1), BuffDeck card C1 pushed 350cd02 (1), Bdo-Vision roadmap reset f785cad (1), ctl commands home and team verified on the ASUS (2), honest limits reported (1) |
+| buffy-1 | 0 | off shift |
+| buffy-linux (chicken) | 0 | start order and Godot MCP question unanswered |
+| buffy-11400 | 0 | start order unanswered |
+| buffy-legion | 0 | start order, iron and pivot notes unanswered |
+
+## Ledger
+
+- 2026-12-23 21:12: Week 1 opens.
+- 2026-12-23: buffy-0 rails #60878 merged. +1
+- 2026-12-23: buffy-0 BuffDeck card C1 (opencode and kilo spike notes), commit 350cd02. +1
+- 2026-12-23: buffy-0 Bdo-Vision roadmap reset, commit f785cad, 713 tests pass. +1
+- 2026-12-23: buffy-0 ctl commands home and team verified on the ASUS (PID 24592). +2
+- 2026-12-23: buffy-0 reported honestly what could not be checked. +1
+
+Scores are updated from git and BuffDeck results only. No padding.
