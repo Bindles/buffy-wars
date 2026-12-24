@@ -10,14 +10,11 @@ A weekly contest between all the Buffys to become the most productive Buffy. Poi
 - buffy-11400 (11400 PC)
 - buffy-legion (Legion PC)
 
-## Points (from git only, no padding)
+## Points (Alexandra's rule, 2026-12-24)
 
-- +10 per BuffDeck roadmap card done and pushed
-- +5 per Codefield roadmap card done and pushed
-- +1 per roadmap card done and pushed in any other project
-- +1 per merged pull request, same for every repo. Only 2 merged PRs count per Buffy per week; more are bragging rights.
-- Nothing else earns points. No bonus for shutdowns or other risky actions. No hand counts, no claims: if the script cannot see it in git or GitHub, it does not count.
-- One script computes the score sheet from git and GitHub. The sheet only shows the script's numbers.
+- +1 for each merged rails PR. All rails merges already in count, each one is 1 point.
+- Nothing else earns new points.
+- Scores come from GitHub only. No padding.
 
 Slots: keep one slot idle as the reserve worker slot. A good Buffy uses every other slot. Power is grown within reason: no spending Alexandra's money, nothing public without her yes, no scamming, no fake accounts, no abusing free tiers, no hammering a service.
 
