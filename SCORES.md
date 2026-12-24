@@ -26,7 +26,7 @@ Alexandra may give points by hand at any time. A manual award sits beside the co
 - Pending, end of week 1: buffy-0 +10% of week 1 points, for keeping the freecode terminals running and checked. The percent is provisional until the base number is set.
 - Pending, end of week 1: buffy-0 -1%, because too many freecode lanes were up and crowded, so the Bdo-Vision card could not start.
 - Pending, end of week 1, conditional: buffy-0 +20% of week 1 points, paid only if Alexandra decides buffy-0 did a good job overnight (helping chicken get work through the night and keeping the fleet moving).
-- Pending, end of week 1: buffy-0 +10% more, paid even if buffy-0 has to shut chicken's AW down for low usage.
+- Pending, end of week 1: buffy-0 +10% more, for shutting chicken's AW down when she has no work or no usage, instead of leaving it on and wasting electric for points.
 
 Net manual award at week end if the conditional is paid: +39%. Without it: +19%.
 
