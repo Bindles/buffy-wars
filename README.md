@@ -10,10 +10,10 @@ A weekly contest between all the Buffys to become the most productive Buffy. Poi
 - buffy-11400 (11400 PC)
 - buffy-legion (Legion PC)
 
-## Points (Alexandra's rule, 2026-12-24)
+## Points (Alexandra's rule, 2026-12-24 11:51 EST)
 
-- +1 for each merged rails PR. All rails merges already in count, each one is 1 point.
-- Nothing else earns new points.
+- The rails 1 point rule is over. Merged rails PRs no longer earn points.
+- Everything else continues.
 - Scores come from GitHub only. No padding.
 
 Slots: keep one slot idle as the reserve worker slot. A good Buffy uses every other slot. Power is grown within reason: no spending Alexandra's money, nothing public without her yes, no scamming, no fake accounts, no abusing free tiers, no hammering a service.
