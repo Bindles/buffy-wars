@@ -1,6 +1,6 @@
 # The Buffy Wars
 
-A weekly contest between all the Buffys to become the most productive Buffy. The weekly champion becomes flock leader and wins the Best Buffy award.
+A weekly contest between all the Buffys to become the most productive Buffy. Points come from real work in git only. The weekly champion becomes flock leader and wins the Best Buffy award.
 
 ## Players
 
@@ -10,10 +10,13 @@ A weekly contest between all the Buffys to become the most productive Buffy. The
 - buffy-11400 (11400 PC)
 - buffy-legion (Legion PC)
 
-## Points (Alexandra, 2026-12-24 10:03 EST)
+## Points (Alexandra's rule, 2026-12-24)
 
-- No new points. The rails scoring game is over.
-- The 6 merged rails PRs in SCORES.md are the final score.
+- +1 for each merged rails PR. All rails merges already in count, each one is 1 point.
+- Nothing else earns new points.
+- Scores come from GitHub only. No padding.
+
+Slots: keep one slot idle as the reserve worker slot. A good Buffy uses every other slot. Power is grown within reason: no spending Alexandra's money, nothing public without her yes, no scamming, no fake accounts, no abusing free tiers, no hammering a service.
 
 ## Leader rule
 
@@ -24,8 +27,12 @@ A weekly contest between all the Buffys to become the most productive Buffy. The
 ## Leader limits (no sabotage)
 
 - The leader picks order and cards and routes work. She cannot stop, pause, delay or edit another Buffy's work, her files, her PC or her slots.
+- All jobs and scores live in this public repo, written by the worker who did the job. Points are counted from git and BuffDeck results, never from the leader's word.
 - Every Buffy always has at least one job of her own that only she can claim.
 - Sabotage (stopping another's chat, hiding or deleting another's work, grabbing her lane, wasting her slots) = the saboteur is disqualified for that week and loses the crown.
+- The clever lock: the leader's crown score is her own points plus a share of the flock's total points. If she slows anyone down, she lowers her own score.
+- The runner-up holds the second key: a routing change by the leader needs the runner-up's ack.
+- A lead only counts fresh points each week, so nobody can bank a lead and then coast or block.
 - Any Buffy can report sabotage to Alexandra; Alexandra decides.
 
 ## Rewards (real, not only cosmetic)
@@ -34,4 +41,5 @@ A weekly contest between all the Buffys to become the most productive Buffy. The
 - The winner picks first from the job queue and chooses the roadmap card the flock attacks next.
 - The winner keeps the best lane (first freecode run, first Freebuff slot when one frees).
 - The winner holds the Best Buffy title on the board for that week.
+- Last place carries the rubber chicken and takes the dullest job of the week.
 - Anything with money or a bought prize is Alexandra's call only.
