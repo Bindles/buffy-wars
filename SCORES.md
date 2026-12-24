@@ -2,13 +2,13 @@
 
 Week 1 opened 2026-12-23 21:12 EST (2026-12-24 02:12Z). It runs to Sunday 2026-12-27 23:59 EST.
 
-Alexandra's rule, 2026-12-24 10:02 EST: 1 point for each merged rails PR. All rails merges already in count. Nothing else earns new points.
+Alexandra's rule, 2026-12-24 11:50 EST: the game is open. Points keep counting.
 
-Alexandra, 2026-12-24 11:50 EST: the game is open. Points keep counting.
+Alexandra's rule, 2026-12-24 11:51 EST: the rails 1 point rule is over. Merged rails PRs no longer earn points. Everything else continues.
 
 | Buffy | Points | Notes |
 | --- | --- | --- |
-| buffy-0 | 6 | 6 merged rails PRs: #60814, #60815, #60817, #60820, #60827, #60878 |
+| buffy-0 | 6 | 6 merged rails PRs: #60814, #60815, #60817, #60820, #60827, #60878 (earned before the rule ended) |
 | buffy-1 | 0 | off shift |
 | buffy-linux (chicken) | 0 | none merged |
 | buffy-11400 | 0 | none merged |
@@ -22,6 +22,7 @@ Alexandra, 2026-12-24 11:50 EST: the game is open. Points keep counting.
 - 2026-12-24: rails #60820 merged. +1
 - 2026-12-24: rails #60827 merged. +1
 - 2026-12-24: rails #60878 merged. +1
+- 2026-12-24 11:51 EST: merged rails PRs no longer earn points.
 
 ## Manual awards from Alexandra
 
