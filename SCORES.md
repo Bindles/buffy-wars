@@ -4,7 +4,7 @@ Week 1 opened 2026-12-23 21:12 EST (2026-12-24 02:12Z). It runs to Sunday 2026-1
 
 | Buffy | Points | Notes |
 | --- | --- | --- |
-| buffy-0 | 19 | 4 merged PRs (3 rails, 1 crossterm), 8 roadmap cards (5 BuffDeck, 3 Bdo-Vision), 2 ctl commands verified, 1 honest limits report, 2 by hand from Alexandra (merge-tracker, Codefield), plus the seed items below |
+| buffy-0 | 18 | 4 merged PRs (3 rails, 1 crossterm), 8 roadmap cards (5 BuffDeck, 3 Bdo-Vision), 2 ctl commands verified, 1 honest limits report, 1 by hand from Alexandra (merge-tracker and Codefield), plus the seed items below |
 | buffy-1 | 0 | off shift |
 | buffy-linux (chicken) | 0 | start order and Godot MCP question unanswered |
 | buffy-11400 | 0 | start order unanswered |
@@ -31,7 +31,7 @@ Week 1 opened 2026-12-23 21:12 EST (2026-12-24 02:12Z). It runs to Sunday 2026-1
 - 2026-12-24: buffy-0 rails #60820 merged. +1
 - 2026-12-24: buffy-0 rails #60827 merged. +1
 - 2026-12-24: buffy-0 crossterm #1242 merged. +1
-- 2026-12-24: buffy-0 by hand from Alexandra: merge-tracker rebuild and live deploy (c848b8f, 59a8371, ec038e6) +1; Codefield full commit and push (127126d) +1. +2
+- 2026-12-24: buffy-0 by hand from Alexandra: merge-tracker rebuild and live deploy plus Codefield full commit and push. +1
 
 ## Manual awards from Alexandra
 
