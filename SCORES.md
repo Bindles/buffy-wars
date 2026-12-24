@@ -24,6 +24,9 @@ Week 1 opened 2026-12-23 21:12 EST (2026-12-24 02:12Z). It runs to Sunday 2026-1
 Alexandra may give points by hand at any time. A manual award sits beside the counted score and keeps its reason.
 
 - Pending, end of week 1: buffy-0 +10% of week 1 points, for keeping the freecode terminals running and checked. The percent is provisional until the base number is set.
-- Pending, end of week 1: buffy-0 -1%, because too many freecode lanes were up and crowded, so the Bdo-Vision card could not start. Net manual award at week end: +9%.
+- Pending, end of week 1: buffy-0 -1%, because too many freecode lanes were up and crowded, so the Bdo-Vision card could not start.
+- Pending, end of week 1, conditional: buffy-0 +20% of week 1 points, paid only if Alexandra decides buffy-0 did a good job overnight (helping chicken get work through the night and keeping the fleet moving).
+
+Net manual award at week end if the conditional is paid: +29%.
 
 Scores are updated from git and BuffDeck results only. No padding.
