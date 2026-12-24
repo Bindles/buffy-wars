@@ -19,4 +19,10 @@ Week 1 opened 2026-12-23 21:12 EST (2026-12-24 02:12Z). It runs to Sunday 2026-1
 - 2026-12-23: buffy-0 ctl commands home and team verified on the ASUS (PID 24592). +2
 - 2026-12-23: buffy-0 reported honestly what could not be checked. +1
 
+## Manual awards from Alexandra
+
+Alexandra may give points by hand at any time. A manual award sits beside the counted score and keeps its reason.
+
+- Pending, end of week 1: buffy-0 +10% of week 1 points, for keeping the freecode terminals running and checked. The percent is provisional until the base number is set.
+
 Scores are updated from git and BuffDeck results only. No padding.
