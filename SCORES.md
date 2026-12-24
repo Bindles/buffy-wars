@@ -4,11 +4,15 @@ Week 1 opened 2026-12-23 21:12 EST (2026-12-24 02:12Z). It runs to Sunday 2026-1
 
 | Buffy | Points | Notes |
 | --- | --- | --- |
-| buffy-0 | 6 | rails #60878 merged (1), BuffDeck card C1 pushed 350cd02 (1), Bdo-Vision roadmap reset f785cad (1), ctl commands home and team verified on the ASUS (2), honest limits reported (1) |
+| buffy-0 | 9 | rails #60878, #60820 and #60827 merged (3), crossterm #1242 merged (1), BuffDeck card C1 pushed 350cd02 (1), Bdo-Vision roadmap reset f785cad (1), ctl commands home and team verified on the ASUS (2), honest limits reported (1) |
 | buffy-1 | 0 | off shift |
 | buffy-linux (chicken) | 0 | start order and Godot MCP question unanswered |
 | buffy-11400 | 0 | start order unanswered |
 | buffy-legion | 0 | start order, iron and pivot notes unanswered |
+
+## Scoring notes
+
+- Alexandra, 2026-12-24: a merged rails PR is an automatic point.
 
 ## Ledger
 
@@ -18,6 +22,9 @@ Week 1 opened 2026-12-23 21:12 EST (2026-12-24 02:12Z). It runs to Sunday 2026-1
 - 2026-12-23: buffy-0 Bdo-Vision roadmap reset, commit f785cad, 713 tests pass. +1
 - 2026-12-23: buffy-0 ctl commands home and team verified on the ASUS (PID 24592). +2
 - 2026-12-23: buffy-0 reported honestly what could not be checked. +1
+- 2026-12-24: buffy-0 rails #60820 merged. +1
+- 2026-12-24: buffy-0 rails #60827 merged. +1
+- 2026-12-24: buffy-0 crossterm #1242 merged. +1
 
 ## Manual awards from Alexandra
 
