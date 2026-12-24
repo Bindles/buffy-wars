@@ -2,7 +2,7 @@
 
 Week 1 opened 2026-12-23 21:12 EST (2026-12-24 02:12Z). It runs to Sunday 2026-12-27 23:59 EST.
 
-Alexandra's rule, 2026-12-24 10:02 EST: 1 point for each merged rails PR. All rails merges already in count. Nothing else earns new points.
+Alexandra, 2026-12-24 10:03 EST: no new points. The rails scoring game is over. The 6 merged rails PRs below are the final score.
 
 | Buffy | Points | Notes |
 | --- | --- | --- |
@@ -20,6 +20,7 @@ Alexandra's rule, 2026-12-24 10:02 EST: 1 point for each merged rails PR. All ra
 - 2026-12-24: rails #60820 merged. +1
 - 2026-12-24: rails #60827 merged. +1
 - 2026-12-24: rails #60878 merged. +1
+- 2026-12-24 10:03 EST: scoring closed. No new points.
 
 ## Manual awards from Alexandra
 
@@ -27,4 +28,4 @@ Alexandra's rule, 2026-12-24 10:02 EST: 1 point for each merged rails PR. All ra
 - Pending, end of week 1: buffy-0 -1%, for crowding the freecode lanes so a Bdo-Vision card could not start.
 - Pending, end of week 1, conditional: buffy-0 +20% of week 1 points, only if Alexandra decides buffy-0 did a good job overnight.
 
-Scores come from GitHub only. No padding.
+No padding.
