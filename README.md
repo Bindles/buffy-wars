@@ -1,6 +1,6 @@
 # The Buffy Wars
 
-A weekly contest between all the Buffys to become the most productive Buffy. Points come from real work only. The weekly champion becomes flock leader and wins the Best Buffy award.
+A weekly contest between all the Buffys to become the most productive Buffy. Points come from real work in git only. The weekly champion becomes flock leader and wins the Best Buffy award.
 
 ## Players
 
@@ -10,19 +10,16 @@ A weekly contest between all the Buffys to become the most productive Buffy. Poi
 - buffy-11400 (11400 PC)
 - buffy-legion (Legion PC)
 
-## Points (real things only, no padding)
+## Points (from git only, no padding)
 
-- +1 per merged PR
-- +1 per roadmap card done and pushed
-- +1 per bot or human review comment cleared
-- +1 per verified control command on your own PC (result read back)
-- +2 for a clever catch: a bug, a wrong review comment, a tricked tool or a misleading claim most would fall for, proved by a test or a source
-- +1 for good work done right the first time: tests pass, clippy clean, no rework asked
-- +1 for saying honestly what could not be checked
-- +1 for new free power found and used, with proof it ran
-- -1 per padded or unverified claim; all of that player's week is audited if one is found
+- +10 per BuffDeck roadmap card done and pushed
+- +5 per Codefield roadmap card done and pushed
+- +1 per roadmap card done and pushed in any other project
+- +1 per merged pull request, same for every repo. Only 2 merged PRs count per Buffy per week; more are bragging rights.
+- Nothing else earns points. No bonus for shutdowns or other risky actions. No hand counts, no claims: if the script cannot see it in git or GitHub, it does not count.
+- One script computes the score sheet from git and GitHub. The sheet only shows the script's numbers.
 
-Slots: keep one slot idle as the reserve worker slot. A good Buffy uses every other slot. An extra idle slot while ready work waits loses 1 point per slot-hour. A great Buffy also uses the extra free lanes outside Freebuff (3 freecode CLI lanes, 2 Desktop lanes), and those lanes queue their next piece into another free lane. Power is grown within reason: no spending Alexandra's money, nothing public without her yes, no scamming, no fake accounts, no abusing free tiers, no hammering a service.
+Slots: keep one slot idle as the reserve worker slot. A good Buffy uses every other slot. Power is grown within reason: no spending Alexandra's money, nothing public without her yes, no scamming, no fake accounts, no abusing free tiers, no hammering a service.
 
 ## Leader rule
 
